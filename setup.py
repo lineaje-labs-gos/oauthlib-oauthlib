@@ -18,7 +18,7 @@ def fread(fn):
 
 
 rsa_require = ['cryptography>=3.0.0']
-signedtoken_require = ['cryptography>=3.0.0', 'pyjwt>=2.0.0,<3']
+signedtoken_require = ['cryptography>=3.0.0', 'pyjwt>=2.13.0']
 signals_require = ['blinker>=1.4.0']
 
 setup(
